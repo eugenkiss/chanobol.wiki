@@ -1,21 +1,24 @@
 FAQ
 ===
 
-#### Why fragments over activites? 
+##### Why fragments over activites? 
 It's easier to communicate / pass complex data between fragments than between activites. It's also more natural to use fragments for a navigation drawer based UI. See [these points](https://github.com/futurice/android-best-practices#activities-and-fragments) for a good summary of the advantages.
 
-#### Why static factory methods for fragment creation? 
+##### Why static factory methods for fragment creation? 
 Actually, I could have used non-static constructors as well. Many arguments you can find in favor of factory methods for fragments are not convincing at all. In the end, it makes no substantial difference either way, it is more a matter of personal preference.
 
-#### Why retaining the activity and fragments on configuration changes instead of recreating?
+##### Why retaining the activity and fragments on configuration changes instead of recreating?
 TODO: Good enough solution, less boilerplate compromises, link to isse
 
-#### Why a fragment based approach over MVP?
+##### Why a fragment based approach over MVP?
 
-#### Why Dagger?
+##### Why Dagger?
 
-#### Why Ion over Picasso for Chanobol?
+##### Why Ion over Picasso for Chanobol?
 
-#### Why Ion over Retrofit for Chanobol?
+##### Why Ion over Retrofit for Chanobol?
 
-#### Why Ion over OkHttp for Chanobol?
+##### Why Ion over OkHttp for Chanobol?
+
+##### Is `UiModule` really necessary?
+Actually no.
