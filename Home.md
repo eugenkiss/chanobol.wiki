@@ -1,3 +1,6 @@
+This is also an open-source 4Chan Browser: https://github.com/Floens/Clover
+Might make sense to look how they do certain things.
+
 FAQ
 ===
 
