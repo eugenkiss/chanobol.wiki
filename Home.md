@@ -14,7 +14,7 @@ So I'm staying with the lesser of the two evils. I had to apply some horrible ba
 
 ##### Why a fragment based approach over a view based MVP approach?
 
-The main reason is that I did not find out if there is something akin to shared element transitions between views. Plus, I simply did not find enough example MVP projects to be convinced that it is really a better approach. If somebody shows me *concretely* the advantages for Chanobol I'm not against it but it must be convincing.
+The main reason is that I did not find out if there is something akin to shared element transitions between views. Plus, I simply did not find enough example MVP projects to be convinced that it is really a better approach. If somebody shows me *concretely* the advantages for Chanobol I'm not against it but it must be convincing and *concrete*.
 
 ##### Why static factory methods for fragment creation? 
 Actually, I could have used non-static constructors as well. Many arguments you can find in favor of factory methods for fragments are not convincing at all. In the end, it makes no substantial difference either way, it is more a matter of personal preference.
