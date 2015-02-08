@@ -16,7 +16,7 @@ The main reason is that I did not find out if there is something akin to shared 
 
 ##### Why static factory methods for fragment creation? 
 
-Actually, I could have used non-static constructors as well. Many arguments you can find in favor of factory methods for fragments are not convincing at all. In the end, it makes no substantial difference either way, it is more a matter of personal preference. The main point is to put the non-transient arguments in a bundle which could also have been done in a non-static constructor. The "real" construction of a fragment happens in `onActivityCreated` anyway.
+Actually, I could have used non-static constructors as well. Many arguments you can find in favor of factory methods for fragments are not convincing at all. In the end, it makes no substantial difference either way, it is more a matter of personal preference. The main point is to put the non-transient arguments in a bundle which could also be done in a non-static constructor. The "real" construction of a fragment happens in `onActivityCreated` anyway.
 
 ##### Why Dagger?
 
