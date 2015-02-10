@@ -10,7 +10,7 @@ FAQ
 
 ~~That said, after having fought with fragment transition bugs (see e.g. issue [#61](https://github.com/eugenkiss/chanobol/issues/61)) I wondered if an activity-based drawer layout solution could have certain advantages. Well, I tried it out [in a branch](https://github.com/eugenkiss/chanobol/tree/feature/activities) where I replaced `ImageFragment` with an `ImageActivity`. The result is suboptimal at best although the transition *mostly* works reliably. Still, the initial transition delay is really slow and the transition stutters often, passing data to activities is limiting and full of boilerplate and an activity-based drawer layout seems to be worse than a fragment-based one. On the other hand, Google's IO app apparently works this way (activity-based drawer layout) and the other Google Apps (Play Games, Newsstand etc.) clearly have (mostly) glitchfree transitions. I'd love to see their solution. I hope in the future most glitches and bugs will be ironed out in Android and best practices will emerge so that I can someday activate transitions again.~~
 
-I'm currently yet again going for the activity-based navigation drawer approach and it seems to work really well after all. Somehow after having restarted my Nexus 7 almost all the glitches/slowness/problems that I encountered went away. iosched-tyle here I come!
+I'm currently yet again going for the activity-based navigation drawer approach and it seems to work really well after all. Somehow after having restarted my Nexus 7 almost all the glitches/slowness/problems that I encountered went away. iosched-style here I come!
 
 ##### Why a fragment based approach over a view based MVP approach?
 
