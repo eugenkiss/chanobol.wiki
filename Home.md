@@ -30,5 +30,3 @@ Actually, I could have used non-static constructors as well. Many arguments you 
 
 ##### Is `UiModule` really necessary?
 Actually no.
-
-##### Why no Lollipop transitions?
