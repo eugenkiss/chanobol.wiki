@@ -1,6 +1,12 @@
 This is also an open-source 4Chan Browser: https://github.com/Floens/Clover
 Might make sense to find out how they do certain things.
 
+Notes
+=====
+
+* I wonder, is there a possibility to catch a crash (NPE) in an activity and only finish the offending activity but not the others in the backstack? The `ImageActivity` sometimes crashes for out of memory reasons or because the image is just too big. But it would suffice if the `ImageActivity` simply would not open. There is no need to crash the entire app and force a restart...
+ 
+
 FAQ
 ===
 
