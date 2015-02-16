@@ -24,6 +24,12 @@ Mainly, I simply did not find enough example MVP projects to be convinced that i
 
 ##### Why Dagger?
 
+Maybe the question that should come before is "Why Dependency Injection"?:
+* http://www.eugenkiss.com/b/dependency-injection/
+
+Some concrete points for Dagger:
+* https://www.reddit.com/r/androiddev/comments/2vwmym/what_advantages_does_dagger_provide/coluz4k
+
 ##### Why Ion over Picasso for Chanobol?
 
 ##### Why Ion over Retrofit for Chanobol?
