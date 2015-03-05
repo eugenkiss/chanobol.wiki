@@ -21,8 +21,6 @@ experience. I am very happy to accept pull requests for new features or
 improvements! I have already created a [bunch of issues](https://github.com/eugenkiss/chanobol/issues) 
 which you could take as a starting point.
 
-I have taken a break from developing Chanobol. The next milestone would be [1.3](https://github.com/eugenkiss/chanobol/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.3).
-
 Mockmode currently is not really working, see issues
 [#34](https://github.com/eugenkiss/chanobol/issues/34) and
 [#47](https://github.com/eugenkiss/chanobol/issues/34).
