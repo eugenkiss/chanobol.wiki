@@ -24,12 +24,3 @@ which you could take as a starting point.
 Mockmode currently is not really working, see issues
 [#34](https://github.com/eugenkiss/chanobol/issues/34) and
 [#47](https://github.com/eugenkiss/chanobol/issues/34).
-
-<sub>
-FYI: Basically, I wanted to create an optimized Chanu for myself with Chanobol.
-As I used only a subset of Chanu's functionality I actually did not really care
-about Chanobol gaining features beyond this subset like for example posting
-replies or choosable themes. My aim was and is to have a polished read-only
-4Chan experience. The aim to implement more features (like posting) only solidified
-when users startet to ask for it.
-</sub>
