@@ -4,3 +4,9 @@ Might make sense to find out how they do certain things.
 * In the beginning Chanobol used a fragment-based (navigation drawer) architecture as well as OkHTTP, Picasso and Retrofit. Over the course of development the architecture was switched to an activity-based (navigation drawer) architecture and Ion.
 * I wonder, is there a possibility to catch a crash (NPE) in an activity and only finish the offending activity but not the others in the backstack? The `ImageActivity` sometimes crashes for out of memory reasons or because the image is just too big or because of deep zoom. But it would suffice if the `ImageActivity` simply would not open. There is no need to crash the entire app and force a restart...
 * I sometimes get crash reports about problems I cannot realistically resolve from my end because they are caused by intricate problems in Ion or the Support Library as a Google search often reveals.
+*  FYI: Basically, I wanted to create an optimized Chanu for myself with Chanobol.
+As I used only a subset of Chanu's functionality I actually did not really care
+about Chanobol gaining features beyond this subset like for example posting
+replies or choosable themes. My aim was and is to have a polished read-only
+4Chan experience. The aim to implement more features (like posting) only solidified
+when users startet to ask for it.
