@@ -9,4 +9,4 @@ As I used only a subset of Chanu's functionality I actually did not really care
 about Chanobol gaining features beyond this subset like for example posting
 replies or choosable themes. My aim was and is to have a polished read-only
 4Chan experience. The aim to implement more features (like posting) only solidified
-when users startet to ask for it.
+when users started to ask for it.
