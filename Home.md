@@ -24,3 +24,5 @@ which you could take as a starting point.
 Mockmode currently is not really working, see issues
 [#34](https://github.com/eugenkiss/chanobol/issues/34) and
 [#47](https://github.com/eugenkiss/chanobol/issues/34).
+
+I'm currently studying Clover's source code. It's pretty good. He uses some solutions that I also arrived at (to need), like ThreadManager (not yet pushed). There's much to learn from it in the next days.
