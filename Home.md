@@ -18,7 +18,7 @@ Status
 
 Chanobol is work in progress and currently offers a read-only 4Chan browsing
 experience. I am very happy to accept pull requests for new features or
-improvements! I have already created a [bunch of issues](https://github.com/eugenkiss/chanobol/issues) 
+improvements (I don't expect them to be perfect or anything like that)! I have already created a [bunch of issues](https://github.com/eugenkiss/chanobol/issues) 
 which you could take as a starting point.
 
 Mockmode currently is not really working, see issues
