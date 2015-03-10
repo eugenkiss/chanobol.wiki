@@ -25,9 +25,6 @@ Mockmode currently is not really working, see issues
 [#34](https://github.com/eugenkiss/chanobol/issues/34) and
 [#47](https://github.com/eugenkiss/chanobol/issues/34).
 
-If you clone this project and want to build/run it you will need to comment
-some offending (marked as such) lines in `build.gradle`. Sadly, I could not find a better way.
-
 <sub>
 FYI: Basically, I wanted to create an optimized Chanu for myself with Chanobol.
 As I used only a subset of Chanu's functionality I actually do not really care
