@@ -1,8 +1,9 @@
   [Chanu]: https://github.com/grzegorznittner/chanu
+  [Clover]: https://github.com/Floens/Clover
   [Play]: https://play.google.com/store/apps/details?id=anabolicandroids.chanobol.reallysfw
   [NSFW]: https://github.com/eugenkiss/chanobol/releases
 
-Chanobol is a 4Chan reader app inspired by [Chanu][].
+Chanobol is a 4Chan reader app inspired mainly by [Chanu][] but also by [Clover][].
 Get the SFW version on the [Play Store][Play] or the unrestricted from [here][NSFW].
 
 For more information check out the following pages.
