@@ -26,6 +26,4 @@ Mockmode currently is not really working, see issues
 [#34](https://github.com/eugenkiss/chanobol/issues/34) and
 [#47](https://github.com/eugenkiss/chanobol/issues/34).
 
-I'm currently studying Clover's source code. It's pretty good. He uses some solutions that I also arrived at (to need), like ThreadManager (not yet pushed). There's much to learn from it in the next days. 
-
-I'm also in the process of adding switchable themes to Chanobol. Turns out this is quite involved mostly because I did not anticipate this new requirement and need to restructure many parts of the code.
+I'm currently studying Clover's source code. It's pretty good. He uses some solutions that I also arrived at (to need), like ThreadManager (not yet pushed).
