@@ -4,6 +4,7 @@ This page gathers situations that I want to test once the testing infrastructure
 * Does a successful new posting lead to a new post being added to the currently viewed thread?
 * Do the thumbnails do not get lost when no internet connection and scrolling post list? Do other pictures do not get lost when no internet connection? (should test more of these internet connection edge cases)
 * Do the thread ordering options really work (bump, replies/image count, date)?
+* Does clicking on reply link open correct reply fragment? Analogous tests for other happy path interactions.
 
 Regressions
 * Does a refresh in PostsActivity lead to new posts being added?
