@@ -10,4 +10,3 @@ about Chanobol gaining features beyond this subset like for example posting
 replies or choosable themes. My aim was and is to have a polished read-only
 4Chan experience. The aim to implement more features (like posting) only solidified
 when users started to ask for it.
-* The replies button of a post should be at the bottom actually because you read from top to bottom and don't want to scroll up to see replies. But because of familiarity the above should not be removed but simply and additional at bottom placed. Or maybe not I dunno.
