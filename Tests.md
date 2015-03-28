@@ -5,6 +5,7 @@ This page gathers situations that I want to test once the testing infrastructure
 * Do the thumbnails do not get lost when no internet connection and scrolling post list? Do other pictures do not get lost when no internet connection? (should test more of these internet connection edge cases)
 * Do the thread ordering options really work (bump, replies/image count, date)?
 * Does clicking on reply link open correct reply fragment? Analogous tests for other happy path interactions.
+* Test dead thread handling (e.g. a refresh for a dead thread should not clear the existing ones but an indication that it's dead should be shown, especially important for watchlist)
 
 Regressions
 * Does a refresh in PostsActivity lead to new posts being added?
