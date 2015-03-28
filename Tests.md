@@ -3,6 +3,7 @@ This page gathers situations that I want to test once the testing infrastructure
 * Does quickly clicking in succesion on reply, quote, board, thread, image etc. lead to only one instantiation of a new thing (activity/fragmen)?
 * Does a successful new posting lead to a new post being added to the currently viewed thread?
 * Do the thumbnails do not get lost when no internet connection and scrolling post list? Do other pictures do not get lost when no internet connection? (should test more of these internet connection edge cases)
+* Do the thread ordering options really work (bump, replies/image count, date)?
 
 Regressions
 * Does a refresh in PostsActivity lead to new posts being added?
