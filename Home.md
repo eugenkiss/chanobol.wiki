@@ -26,6 +26,4 @@ Mockmode currently is not really working, see issues
 [#34](https://github.com/eugenkiss/chanobol/issues/34) and
 [#47](https://github.com/eugenkiss/chanobol/issues/34).
 
-I'm currently studying Clover's source code. It's pretty good. He uses some solutions that I also arrived at (to need), like ThreadManager (not yet pushed).
-
-Implementing the watchlist lead to a huge refactoring need and was much more subtle and complex than anticipated. Still, on 29th March it should be ready.
+I'm still studying Clover's source code.
