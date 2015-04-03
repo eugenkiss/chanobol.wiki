@@ -31,11 +31,3 @@ scrolling information. In the vein of [The Google I/O 2014 Android App][iosched]
 Chanobol employs an activity-based drawer layout. With [Ion][] 4Chan's [API][]
 is mapped to the interface `ChanService` in the `api` package. On top of that,
 Ion takes care of loading and caching images.
-
-<sub>
-A constraint I set is that Chanobol must be runnable on API Level 9 to see what
-kind of workarounds are needed and what pitfalls there are for developing an
-Android application that is backwards compatible. That is the reason for the
-[`com.android.support:`*X*][Support]-dependencies as well as the dependency on
-[Nine Old Androids][].
-</sub>
