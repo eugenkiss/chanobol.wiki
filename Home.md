@@ -27,3 +27,5 @@ Mockmode currently is not really working, see issues
 [#47](https://github.com/eugenkiss/chanobol/issues/34).
 
 I'm still studying Clover's source code.
+
+Support for API < 15 has been dropped because I didn't want to make so many compromises anymore.
