@@ -18,8 +18,8 @@ Maybe the question that should come before is "Why Dependency Injection"?:
 Some concrete points for Dagger:
 * https://www.reddit.com/r/androiddev/comments/2vwmym/what_advantages_does_dagger_provide/coluz4k
 
-##### Why Ion over Picasso for Chanobol?
+##### Why Ion over Picasso, Retrofit & OkHttp for Chanobol?
 
-##### Why Ion over Retrofit for Chanobol?
+In general, see: http://www.reddit.com/r/androiddev/comments/30v3ig/moshi_a_new_json_library_from_square/cpwdgi2
 
-##### Why Ion over OkHttp for Chanobol?
+TODO: Specific problems and advantages.
