@@ -8,6 +8,7 @@ This page gathers situations that I want to test once the testing infrastructure
 * Test dead thread handling (e.g. a refresh for a dead thread should not clear the existing ones but an indication that it's dead should be shown, especially important for watchlist)
 * Test configuration changes
 * Test background updating, see [#179](https://github.com/eugenkiss/chanobol/issues/179)
+* Test what happens if an activity get null (or otherwise invalid) arguments (e.g. board is null for ThreadsActivity) and expect a helpful error message with a graceful shutdown or simply a sensible ignoring/default value of the null parameter.
 
 Regressions
 * Does a refresh in PostsActivity lead to new posts being added?
