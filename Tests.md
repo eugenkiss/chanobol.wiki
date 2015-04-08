@@ -10,7 +10,8 @@ This page gathers situations that I want to test once the testing infrastructure
 * Test background updating, see [#179](https://github.com/eugenkiss/chanobol/issues/179)
 * Test what happens if an activity get null (or otherwise invalid) arguments (e.g. board is null for ThreadsActivity) and expect a helpful error message with a graceful shutdown or simply a sensible ignoring/default value of the null parameter.
 * Test what happens if the returned watchlist thread is null.
-* Test if large threads crash the app.
+* Test if large threads crash the app. See https://github.com/eugenkiss/chanobol/commit/f9ba58c20421a74f472ecb76bcdb13e85a9f5f8d
+* Test if adding pictures while in MediaActivity doesn't crash it. See https://github.com/eugenkiss/chanobol/commit/5e1f44324525fb21233c698b888bbd71752d9921
 
 Regressions
 * Does a refresh in PostsActivity lead to new posts being added?
