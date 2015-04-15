@@ -27,3 +27,9 @@ Mockmode currently is not really working, see issues
 [#47](https://github.com/eugenkiss/chanobol/issues/34).
 
 Motivation to work further on Chanobol is diminishing. I still want to implement posting functionality but after that I'm going to take a long (unbounded) break. If somebody else wants to take ownership of Chanobol in order to keep improving it I'd be happy to transfer it.
+
+
+Contributors
+------------
+
+[wadlieb](https://github.com/wadlieb)
