@@ -4,7 +4,7 @@
   [NSFW]: https://github.com/eugenkiss/chanobol/releases
 
 Chanobol is a 4Chan reader app for Android inspired mainly by [Chanu][] but also by [Clover][] and by the great post designs of Montanax's [Miko](https://github.com/Montanax/Miko). Chanobol adopted parts of Clover's nice-to-read source code for specific functionalities.
-Get the SFW version on the [Play Store][Play] or the unrestricted from [here][NSFW].
+Get the SFW version on the [Play Store][Play] or the unrestricted from [here][NSFW] and take a look at [a video from version 1.3.8](https://www.youtube.com/watch?v=EFjXVy6vtjU).
 
 For more information check out the following pages.
 
@@ -26,7 +26,7 @@ Mockmode currently is not really working, see issues
 [#34](https://github.com/eugenkiss/chanobol/issues/34) and
 [#47](https://github.com/eugenkiss/chanobol/issues/34).
 
-Motivation to work further on Chanobol is diminishing. I still want to implement posting functionality but after that I'm going to take a long (unbounded) break. If somebody else wants to take ownership of Chanobol in order to keep improving it I'd be happy to transfer it.
+Motivation to work further on Chanobol is diminishing. I still want to implement posting functionality but after that I'm going to take a long (unbounded) break. If somebody else wants to take ownership of Chanobol in order to keep improving it I'd be happy to transfer it (both Github and Play Store entry).
 
 
 Contributors
