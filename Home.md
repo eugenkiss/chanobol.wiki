@@ -17,16 +17,9 @@ For more information check out the following pages.
 Status
 ------
 
-Chanobol is work in progress and currently offers a read-only 4Chan browsing
-experience. I am very happy to accept pull requests for new features or
-improvements (I don't expect them to be perfect or anything like that)! I have already created a [bunch of issues](https://github.com/eugenkiss/chanobol/issues) 
-which you could take as a starting point.
+Chanobol offers a read-only 4Chan browsing experience.
 
-Mockmode currently is not really working, see issues
-[#34](https://github.com/eugenkiss/chanobol/issues/34) and
-[#47](https://github.com/eugenkiss/chanobol/issues/34).
-
-Motivation to work further on Chanobol is diminishing. I still want to implement posting functionality but after that I'm going to take a long (unbounded) break. If somebody else wants to take ownership of Chanobol in order to keep improving it I'd be happy to transfer it (both Github and Play Store entry).
+The initial author stopped working on this project. If somebody else wants to take ownership of Chanobol in order to keep improving it I'd be happy to transfer it (both Github and Play Store entry).
 
 
 Contributors
