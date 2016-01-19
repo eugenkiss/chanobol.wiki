@@ -25,5 +25,5 @@ The initial author stopped working on this project. If somebody else wants to ta
 Contributors
 ------------
 
-[wadlieb](https://github.com/wadlieb)
-[Michael Cook](http://cookicons.co/) (icon)
+* [wadlieb](https://github.com/wadlieb)
+* [Michael Cook](http://cookicons.co/) (icon)
